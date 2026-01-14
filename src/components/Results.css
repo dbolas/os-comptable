@@ -1,0 +1,109 @@
+.results-section {
+  background: linear-gradient(135deg, var(--color-gray-light) 0%, var(--color-white) 100%);
+}
+
+.results-header {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.results-badge {
+  display: inline-block;
+  background: var(--color-green-dark);
+  color: var(--color-white);
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.result-card {
+  background: var(--color-white);
+  border-radius: var(--border-radius-xl);
+  padding: var(--spacing-xl);
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.result-card:hover {
+  border-color: var(--color-green-light);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.result-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-primary) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--spacing-md);
+  color: var(--color-white);
+}
+
+.result-stat {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-green-dark);
+  line-height: 1;
+  margin-bottom: var(--spacing-xs);
+}
+
+.result-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.result-sublabel {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+}
+
+.results-disclaimer {
+  text-align: center;
+  margin-top: var(--spacing-xl);
+  padding: 1.5rem;
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--color-accent);
+}
+
+.results-disclaimer p {
+  margin: 20px;
+  color: var(--color-text);
+  font-style: italic;
+}
+
+.results-disclaimer strong {
+  color: var(--color-green-dark);
+}
+
+@media (max-width: 968px) {
+  .results-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-stat {
+    font-size: 2rem;
+  }
+}

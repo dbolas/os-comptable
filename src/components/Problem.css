@@ -1,0 +1,80 @@
+.problem-section {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.problem-section .section-badge {
+  background: linear-gradient(135deg, var(--color-green-light) 0%, var(--color-green-dark) 100%);
+  color: var(--color-white);
+}
+
+.problem-section .section-title {
+  color: var(--color-white);
+}
+
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.problem-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-xl);
+  text-align: center;
+  transition: var(--transition);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.problem-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-5px);
+}
+
+.problem-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--color-green-light) 0%, var(--color-green-dark) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--spacing-md);
+  color: var(--color-white);
+}
+
+.problem-title {
+  color: var(--color-white);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.25rem;
+}
+
+.problem-description {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+
+.problem-conclusion {
+  text-align: center;
+  padding: var(--spacing-xl);
+  background: rgba(126, 217, 87, 0.2);
+  border-radius: var(--border-radius-lg);
+  border-left: 4px solid var(--color-green-light);
+}
+
+.problem-conclusion p {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.problem-conclusion strong {
+  color: var(--color-green-light);
+}
+
+@media (max-width: 768px) {
+  .problems-grid {
+    grid-template-columns: 1fr;
+  }
+}
