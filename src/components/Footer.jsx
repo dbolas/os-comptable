@@ -57,6 +57,10 @@ export default function Footer() {
           </div>
         </div>
 
+        <div className="footer-compliance">
+          <p>Approche conforme aux usages et API officielles des logiciels comptables utilisés.</p>
+        </div>
+
         <div className="footer-bottom">
           <p>&copy; {currentYear} Compta-Concept. Tous droits réservés.</p>
           <div className="footer-legal">

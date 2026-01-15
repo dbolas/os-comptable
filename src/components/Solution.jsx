@@ -36,9 +36,17 @@ export default function Solution() {
           <span className="solution-badge">OS Comptable – Phase pilote</span>
           <h2 className="section-title">Une approche, pas un logiciel imposé</h2>
           <p className="solution-intro">
-            OS Comptable – Phase pilote est une approche d'automatisation progressive, actuellement testée auprès de cabinets volontaires.
+            OS Comptable n'est pas un logiciel ni une solution SaaS, mais une approche d'automatisation progressive, testée avec des cabinets pilotes.
           </p>
-          <p className="solution-integration">Elle s'intègre autour de vos outils existants (Pennylane, Cegid, Sage, etc.), sans les remplacer.</p>
+          <p className="solution-orchestration">
+            Les automatisations sont orchestrées via un outil d'orchestration de workflows, agissant uniquement en périphérie des logiciels comptables, sans modification de leur fonctionnement interne.
+          </p>
+          <div className="solution-interop">
+            <h4 className="interop-title">Interopérabilité</h4>
+            <p className="interop-text">
+              OS Comptable s'intègre autour des outils existants du cabinet (ex. Pennylane, Cegid, Sage...), exclusivement via leurs mécanismes officiels.
+            </p>
+          </div>
           <div className="solution-guarantees">
             <span>Aucun changement brutal.</span>
             <span>Aucun verrouillage.</span>

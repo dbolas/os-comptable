@@ -56,6 +56,9 @@ export default function Results() {
           <p>
             Ces résultats <strong>dépendent du contexte du cabinet</strong> et sont évalués progressivement.
           </p>
+          <p className="results-legal">
+            Les objectifs présentés ne constituent pas des engagements contractuels et sont évalués dans le cadre de tests progressifs.
+          </p>
         </div>
       </div>
     </section>

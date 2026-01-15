@@ -30,7 +30,7 @@ export default function CTA() {
           </div>
           <div className="cta-action">
             <a href="#" className="btn btn-primary btn-xl">
-              Parler de votre cabinet avec un expert
+              Échanger sur la phase pilote
             </a>
           </div>
         </div>
